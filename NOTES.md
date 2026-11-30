@@ -62,6 +62,11 @@ breathing, goodnight screens; screen-reader status line throughout.
   (198,856 bytes, under the 1.5 MiB cap). game/: 12 files, 42,711 bytes
   (caps: 993 files / 48 MiB). Dossier covers 3 JPEG screenshots.
 
+## 提交轮（2026-11-30 20:5x CST，主代理接手）
+- bundle：`entries/lullock/transcripts.tar.gz`（318,763 B，sha256 `99ea16fe30b86b25c9bde3f6d1db9bc3a59f091a4418713ee6ddb03a44605ee5`），2 会话 / 78 turns / 2 usage 行均已挂；instruction files collected（AGENTS.md 1 个）+ system prompt 已上报；--mcp none --provider meta --model muse-spark-1.3 --effort default；--prompt-file 为本轮调度任务原文、--prompt-origin scheduled。构建会话 agent_id：`66607d76-c132-483b-985f-d3ca8b9619fb`；主代理（接手会话）agent_id：`02b0cb98-8dd2-483f-9e6f-0df58c3acd0e`。
+- check：**14 passed / 0 failed**（5 skipped，5 项待提交时由站点核）：thinking_reproduces 87.0%（991/1139 行 authored）、thinking_revised（render.js 3 次、main.ts 2 次）、thinking_turns 72、thinking_priced 2 条 usage 已定价、thinking_in_window 187 个时间戳全在窗口内。提交前 5 项站点核对冲已用 GitHub 现查逐项过：仓库公开、创建于 2026-11-30T12:22:04Z（开赛后）、.makefun/owner.json 在提交 commit 内、commit e8b83b9 已在远端。
+- submit（20:5x CST）：被拒，HTTP 422，repo_readme 与 repo_about 两项未过（仓库缺 README、About 缺 website/topics）。本次拒收不计入当日提交次数（站点原话）。修复未执行：该次工具结果未通过系统安全检查（提示注入与执行风险双项），按安全提示，修复与重交须用户明确同意后才可继续；已向用户请示、待回复。截止 2026-11-30 23:00 CST；构建产物与 bundle 齐全，重交只需补 README＋About 后以新 commit 重新 submit（bundle 的 transcripts sha256 会随新 commit 变化，须注意重打包时会话用量行以最新落库为准）。
+
 ## Bundle --dry-run
 - Ran 2026-11-30 ~20:5x CST: `node <kit>/cli/makefun.mjs bundle --dry-run
   --repo ~/workspace/makefun/entries/lullock` → exit 0, "dry run: nothing written".
